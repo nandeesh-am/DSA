@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/nandeesh-am/DSA/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/nandeesh-am/DSA/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0125-valid-palindrome](https://github.com/nandeesh-am/DSA/tree/master/0125-valid-palindrome) |
+| [0151-reverse-words-in-a-string](https://github.com/nandeesh-am/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/nandeesh-am/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0344-reverse-string](https://github.com/nandeesh-am/DSA/tree/master/0344-reverse-string) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/nandeesh-am/DSA/tree/master/2300-successful-pairs-of-spells-and-potions) |
@@ -172,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/nandeesh-am/DSA/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/nandeesh-am/DSA/tree/master/0014-longest-common-prefix) |
 | [0125-valid-palindrome](https://github.com/nandeesh-am/DSA/tree/master/0125-valid-palindrome) |
+| [0151-reverse-words-in-a-string](https://github.com/nandeesh-am/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/nandeesh-am/DSA/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/nandeesh-am/DSA/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/nandeesh-am/DSA/tree/master/0344-reverse-string) |
