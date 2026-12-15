@@ -153,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0184-department-highest-salary](https://github.com/nandeesh-am/DSA/tree/master/0184-department-highest-salary) |
 | [0197-rising-temperature](https://github.com/nandeesh-am/DSA/tree/master/0197-rising-temperature) |
 | [0619-biggest-single-number](https://github.com/nandeesh-am/DSA/tree/master/0619-biggest-single-number) |
+| [0620-not-boring-movies](https://github.com/nandeesh-am/DSA/tree/master/0620-not-boring-movies) |
 | [1068-product-sales-analysis-i](https://github.com/nandeesh-am/DSA/tree/master/1068-product-sales-analysis-i) |
 | [1693-daily-leads-and-partners](https://github.com/nandeesh-am/DSA/tree/master/1693-daily-leads-and-partners) |
 | [1729-find-followers-count](https://github.com/nandeesh-am/DSA/tree/master/1729-find-followers-count) |
