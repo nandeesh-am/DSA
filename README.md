@@ -155,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0619-biggest-single-number](https://github.com/nandeesh-am/DSA/tree/master/0619-biggest-single-number) |
 | [0620-not-boring-movies](https://github.com/nandeesh-am/DSA/tree/master/0620-not-boring-movies) |
 | [0627-swap-sex-of-employees](https://github.com/nandeesh-am/DSA/tree/master/0627-swap-sex-of-employees) |
+| [1045-customers-who-bought-all-products](https://github.com/nandeesh-am/DSA/tree/master/1045-customers-who-bought-all-products) |
 | [1068-product-sales-analysis-i](https://github.com/nandeesh-am/DSA/tree/master/1068-product-sales-analysis-i) |
 | [1693-daily-leads-and-partners](https://github.com/nandeesh-am/DSA/tree/master/1693-daily-leads-and-partners) |
 | [1729-find-followers-count](https://github.com/nandeesh-am/DSA/tree/master/1729-find-followers-count) |
